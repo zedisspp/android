@@ -11,25 +11,25 @@
     
     <!-- Repos -->
     <!-- Device -->
-    <project path="device/motorola/bangkk" name="device_motorola_bangkk" remote="bangkk" revision="axion-17.0" clone-depth="1" />
+    <project path="device/motorola/bangkk" name="device_motorola_bangkk" remote="bangkk" revision="lunaris-16.2" clone-depth="1" />
 
     <!-- Device common -->
-    <project path="device/motorola/sm6375-common" name="device_motorola_sm6375-common" remote="bangkk" revision="axion-17.0" clone-depth="1" />
+    <project path="device/motorola/sm6375-common" name="device_motorola_sm6375-common" remote="bangkk" revision="lunaris-16.2" clone-depth="1" />
 
     <!-- Vendor -->
-    <project path="vendor/motorola/bangkk" name="vendor_motorola_bangkk" remote="bangkk" revision="seventeen" clone-depth="1" />
+    <project path="vendor/motorola/bangkk" name="vendor_motorola_bangkk" remote="bangkk" revision="baklava" clone-depth="1" />
     
     <!-- Vendor common -->
-    <project path="vendor/motorola/sm6375-common" name="vendor_motorola_sm6375-common" remote="bangkk" revision="seventeen" clone-depth="1" />
+    <project path="vendor/motorola/sm6375-common" name="vendor_motorola_sm6375-common" remote="bangkk" revision="baklava" clone-depth="1" />
 
     <!-- Kernel -->
     <project path="kernel/motorola/sm6375" name="kernel_motorola_sm6375" remote="bangkk" revision="17.0" clone-depth="1" />
 
     <!-- Hardware motorola -->
-    <project path="hardware/motorola" name="hardware_motorola" remote="bangkk" revision="seventeen" clone-depth="1" />
+    <project path="hardware/motorola" name="hardware_motorola" remote="bangkk" revision="baklava" clone-depth="1" />
     
     <!-- Hardware nfc -->
-    <project path="hardware/samsung/slsi/nfc" name="hardware_samsung_slsi_nfc" remote="bangkk" revision="seventeen" clone-depth="1" />
+    <project path="hardware/samsung/slsi/nfc" name="hardware_samsung_slsi_nfc" remote="bangkk" revision="baklava" clone-depth="1" />
 
     <!-- Dolby -->
     <project path="hardware/dolby" name="android_hardware_dolby" remote="bangkk" revision="main" clone-depth="1" />
