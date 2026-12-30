@@ -1,7 +1,7 @@
 ![bangkk](banner/bangkk.png)
-# Axion OS Manifest / Motorola Moto G84 5G (bangkk)
+# InfinityX Manifest / Motorola Moto G84 5G (bangkk)
 
 ```
 mkdir -p .repo/local_manifests
-curl -o .repo/local_manifests/axion_bangkk.xml -L "https://raw.githubusercontent.com/zedisspp/android/refs/heads/axion-17.0/axion_bangkk.xml"
+curl -o .repo/local_manifests/infinity_bangkk.xml -L "https://raw.githubusercontent.com/zedisspp/android/refs/heads/infinity-17.0/infinity_bangkk.xml"
 ```
